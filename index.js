@@ -1,3 +1,5 @@
+//1//
+
 // var lengthOfLastWord = function (s) {
 //   let trimmed = s.trim();
 //   let words = trimmed.split(" ");
@@ -19,6 +21,8 @@
 
 // plusOne([1, 2, 3]);
 // console.log(plusOne([1, 2, 3]));
+
+//2//
 
 // /**
 //  * @param {number} x
@@ -42,6 +46,8 @@
 // };
 
 // addStrings("", "");
+
+//3//
 
 // /**
 //  * @param {number} num
@@ -67,6 +73,7 @@
 // sortedSquares([-4, -1, 0, 3, 10]);
 // console.log(sortedSquares([-4, -1, 0, 3, 10]));
 
+//4//
 // /**
 //  * @param {number[]} arr
 //  * @return {boolean}
@@ -82,6 +89,8 @@
 
 // threeConsecutiveOdds([2, 6, 4, 1]);
 // console.log(threeConsecutiveOdds([2, 6, 4, 1]));
+
+//5//
 
 // /**
 //  * @param {string[]} words
@@ -102,3 +111,100 @@
 
 // findWordsContaining(["hello", "world", "leetcode"], "w");
 // console.log(findWordsContaining(["hello", "world", "leetcode"], "w"));
+
+//6//
+// /**
+//  * @param {ListNode} list1
+//  * @param {ListNode} list2
+//  * @return {ListNode}
+//  */
+// var mergeTwoLists = function (list1, list2) {
+//   let dummy = new ListNode(0);
+//   let current = dummy;
+
+//   while (list1 !== null && list2 !== null) {
+//     if (list1.val <= list2.val) {
+//       current.next = list1;
+//       list1 = list1.next;
+//     } else {
+//       current.next = list2;
+//       list2 = list2.next;
+//     }
+//     current = current.next;
+//   }
+
+//   if (list1 !== null) {
+//     current.next = list1;
+//   } else {
+//     current.next = list2;
+//   }
+
+//   return dummy.next;
+// };
+// console.log(mergeTwoLists([1, 2, 4], [1, 3, 4]));
+
+//7//
+// /**
+//  * @param {number[]} nums
+//  * @param {number} val
+//  * @return {number}
+//  */
+// var removeElement = function (nums, val) {
+//   let k = 0;
+
+//   for (let i = 0; i < nums.length; i++) {
+//     if (nums[i] !== val) {
+//       nums[k] = nums[i];
+//       k++;
+//     }
+//   }
+
+//   return k;
+// };
+
+//8//
+// /**
+//  * @param {string} s
+//  * @return {string}
+//  */
+// var reverseWords = function (s) {
+//   let words = s.split(" ");
+//   let reversedWords = words.map((word) => word.split("").reverse().join(""));
+//   return reversedWords.join(" ");
+// };
+
+//9//
+// /**
+//  * @param {string[]} words
+//  * @return {string[]}
+//  */
+// var commonChars = function (words) {
+//   let common = words[0].split("");
+
+//   for (let i = 1; i < words.length; i++) {
+//     let word = words[i].split("");
+//     common = common.filter((char) => {
+//       let index = word.indexOf(char);
+//       if (index !== -1) {
+//         word.splice(index, 1);
+//         return true;
+//       }
+//       return false;
+//     });
+//   }
+
+//   return common;
+// };
+
+//10//
+// function largestOddNumber(num) {
+//   for (let i = num.length - 1; i >= 0; i--) {
+//     let digit = num[i];
+
+//     if (digit % 2 === 1) {
+//       return num.substring(0, i + 1);
+//     }
+//   }
+
+//   return "";
+// }
